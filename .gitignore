@@ -36,4 +36,6 @@ Thumbs.db
 .parcel-cache/
 
 # Testing
-coverage/
+coverage/git remote add origin https://github.com/TUO_USERNAME/NOME_REPO.gitgit push -u origin main
+
+.claude
